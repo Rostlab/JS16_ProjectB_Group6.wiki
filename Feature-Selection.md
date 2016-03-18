@@ -1,15 +1,33 @@
 Below are the list of features used
 
+Unknown features have value '?'.
+
+* **Name:** the name of the character.
+
 ### Features:
-1. **Culture:** social group to which a character belongs.
-1. **Allegiance:**  House to which a character has allegiance. 
-1. **Born:** effective data of birth. The AC and BC labels have been adjusted to represent a single time scale for year of birth
-1. **Title:** indicates social status or nobility. Incase of multiple titles, the title with higher social standing has been used.
-1. **Book1:** indicates whether character appears in the book A Game of Thrones. 
-1. **Book2:** indicates whether character appears in the book A Clash of Kings
-1. **Book3:** indicates whether character appears in the book A Storm of Swords
-1. **Book4:** indicates whether character appears in the book A Feast for Crows
-1. **Book5:** indicates whether character appears in the book A Dance with Dragons
+1. **Title:** Social status or nobility. 
+1. **Male:** Gender, 1 - male, 0 - female.
+1. **Culture:** Social group to which a character belongs.
+1. **Date of Birth:** 
+1. **Date of Death:**
+1. **Mother:** Mother of the character 
+1. **Father:** Father of the character
+1. **Heir:** Heir of the character
+1. **Place of Birth:** Region, where the character was born.
+1. **Place of Death:** Region, where the character died.
+1. **House:** House, to which the character belongs.
+1. **Spouse:** Spouse of the character.
+1. **Allegiance:**  House to which a character has allegiance. Not yet supported by database, but implemented.
+1. **CharacterPopularity:**
+1. **Books:**
+1. **placeOfLastVisit:** Region, which was last visited by teh character.
+1. **isAliveMother:** Represents whether the mother of the character is dead or alive. Only if respective feature is defined.
+1. **isAliveFather:** Represents whether the father of the character is dead or alive. Only if respective feature is defined.
+1. **isAliveHeir:** Represents whether the heir of the character is dead or alive. Only if respective feature is defined.
+1. **isAliveSpouse:** Represents whether the spouse of the character is dead or alive. Only if respective feature is defined.
+1. **isAliveAllegiance:** Represents whether the allegiance of the character is dead or alive. Only if respective feature is defined.
+1. **isMarried:** Represents whether the character is married. Only if respective feature (spouse) is defined.
+1. **Age:** Time-reference: 305 AC. Characters born more than 100 years ago, which have not died yet have age 100.
 
 ### Class Label:
-* **isAlive:** represents whether the character is dead or alive
+* **isAlive:** Represents whether the character is dead or alive. Characters born more than 100 years ago are considered dead.
