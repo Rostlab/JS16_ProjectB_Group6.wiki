@@ -23,9 +23,9 @@ Weighted Avg. 0.713     0.289      0.713     0.713     0.713       0.79
 
 === Confusion Matrix ===  
 
-a b <-- classified as  
-38 17 | a = Alive  
-16 44 | b = Dead  
+> a   b <-- classified as  
+> 38 17 | a = Alive  
+> 16 44 | b = Dead  
   
 However the performance for dataset 2 and dataset 3 were not the same. This could be attributed to the large number of missing features for many of the characters in these larger datasets. 
 
@@ -58,32 +58,49 @@ Weighted Avg. 0.736     0.355      0.758     0.736     0.745      0.76
 
 === Confusion Matrix ===  
 
-  a   b <-- classified as  
-1137 314 | a = Alive  
- 199 296 | b = Dead  
+>   a    b <-- classified as  
+> 1137 314 | a = Alive  
+>  199 296 | b = Dead  
 
 **Ranking of Attributes using Relief F score**  
-0.09480986639259702      FfC  
-0.07291363981192191      house  
-0.05979625565956465      culture  
-0.052158273381294196     DwD  
-0.043165467625899026     isNoble  
-0.043165467625899026     male  
-0.03491544426796254      title  
-0.028145764263670943     age  
-0.027749229188078366     SoS  
-0.024768756423432896     isMarried  
-0.01783144912641327      isAliveSpouse  
-0.01505652620760542      CoK  
-0.013514902363823281     isRelatedToDead  
-0.01228160328879757      GoT  
-0.010739655549845857     popularityScore  
-0.004367934224049325     isAliveFather  
-0.0038540596094552874    isPopular  
-0.0036485097636176724    isAliveMother  
-0.0034943473792394615    isAliveHeir  
-0.0030524152106885974    numDeadRelations  
-0.0010731507869434253    spouse  
-0.0001523361764684993536 father  
-0.0001518796244910712576 mother  
-0.00010044143503417536   heir  
+> 0.09480986639259702      FfC  
+> 0.07291363981192191      house  
+> 0.05979625565956465      culture  
+> 0.052158273381294196     DwD  
+> 0.043165467625899026     isNoble  
+> 0.043165467625899026     male  
+> 0.03491544426796254      title  
+> 0.028145764263670943     age  
+> 0.027749229188078366     SoS  
+> 0.024768756423432896     isMarried  
+> 0.01783144912641327      isAliveSpouse  
+> 0.01505652620760542      CoK  
+> 0.013514902363823281     isRelatedToDead  
+> 0.01228160328879757      GoT  
+> 0.010739655549845857     popularityScore  
+> 0.004367934224049325     isAliveFather  
+> 0.0038540596094552874    isPopular  
+> 0.0036485097636176724    isAliveMother  
+> 0.0034943473792394615    isAliveHeir  
+> 0.0030524152106885974    numDeadRelations  
+> 0.0010731507869434253    spouse  
+> 0.0001523361764684993536 father  
+> 0.0001518796244910712576 mother  
+> 0.00010044143503417536   heir  
+
+## PLOD 
+Below are the top 10 PLODs  
+
+Top 10:  
+> Grazdan zo Galare 99.6  
+> Ghael 99.3  
+> Tytos Blackwood 99.3  
+> Tyrion Tanner 98.4  
+> Valaena Velaryon 98.3  
+> Lancel Lannister 98.2   
+> Zollo 98  
+> Tommen Baratheon 97.9  
+> Urswyck 97.9  
+> Willis Fell 97.8  
+
+The PLOD for all characters are here -> [weka_pred.json.txt](https://github.com/Rostlab/JS16_ProjectB_Group6/files/190822/weka_pred.json.txt)
