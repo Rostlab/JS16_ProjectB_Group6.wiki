@@ -1,5 +1,5 @@
 ## Overview:
-A total of 31 features which includes age, gender, popularity, character relation to dead, nobility, house etc., was collected for 1946 characters. The Final prediction model uses 26 attributes.
+A total of 31 features which includes age, gender, popularity, character relation to dead, nobility, house etc., was collected for 1946 characters. The Final prediction model uses 24 attributes.
 
 Please see [here](https://github.com/Rostlab/JS16_ProjectB_Group6/wiki/Feature-Selection) for the list of features and their description.
 
